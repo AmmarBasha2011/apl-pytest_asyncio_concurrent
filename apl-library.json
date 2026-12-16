@@ -1,0 +1,20 @@
+{
+  "name": "pytest_asyncio_concurrent",
+  "package": "pytest-asyncio-concurrent",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_asyncio_concurrent للغة APL",
+  "description": "مكتبة pytest_asyncio_concurrent للغة APL. كلمات عربية للغة APL تلف حزمة pytest_asyncio_concurrent.",
+  "entry": "pytest_asyncio_concurrent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-asyncio-concurrent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_asyncio_concurrent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_asyncio_concurrent"
+}
